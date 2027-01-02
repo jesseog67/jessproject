@@ -104,3 +104,29 @@ container {
 margin: 0 auto;
 padding: 20px 0;
            }
+h3{
+  color: black;
+font-family: Arial, Helvetica, sans-serif;
+font-size: xx-large;
+  }
+
+
+ ul {
+  display: table;       /* shrinks the list to fit its longest line */
+  margin: 0 auto;       /* centers the entire list block inside the box */
+  text-align: left;     /* keeps bullets right next to the text */
+  padding: 20px;
+  border: 5px solid green;
+  border-radius: 30px;
+  font-size:x-large;
+}
+
+li {
+  margin-bottom: 8px;   /* adds clean spacing between items */
+}
+
+ 
+
+
+
+
